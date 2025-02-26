@@ -1,4 +1,3 @@
-# How to use git
 Git is a version control system that allows you to keep track of changes in your code. In this guide we will show you how to use git.
 
 ## Install git
