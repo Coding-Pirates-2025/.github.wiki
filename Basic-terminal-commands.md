@@ -30,6 +30,10 @@ To list the files and directories in the current directory, you can use the `ls`
 ```
 ls
 ```
+You can also list the files and directories in a specific directory by providing the directory name as an argument. For example, to list the files and directories in the `Documents` directory, you would type
+```
+ls Documents
+```
 
 ### Printing the working directory
 To print the current working directory, you can use the `pwd` command. For example, to print the current working directory, you would type
