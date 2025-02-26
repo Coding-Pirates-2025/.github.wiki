@@ -10,6 +10,8 @@ Here are some basic terminal commands that you can use to navigate through your 
 - `cp` - Copy file or directory
 - `mv` - Move file or directory
 - `cat` - Concatenate and display file content
+- `head` - Display the first lines of a file
+- `tail` - Display the last lines of a file
 
 ### Navigation
 To navigate to a directory, use the `cd` command followed by the directory name. For example, to navigate to the `Documents` directory, you would type
@@ -80,5 +82,26 @@ To concatenate and display the content of a file, you can use the `cat` command 
 ```
 cat example.txt
 ```
+
+### Displaying the first lines of a file
+To display the first lines of a file, you can use the `head` command followed by the file name. For example, to display the first 10 lines of a file called `example.txt`, you would type
+```
+head example.txt
+```
+You can also specify the number of lines to display by providing a number as an argument. For example, to display the first 5 lines of a file called `example.txt`, you would type
+```
+head -n 5 example.txt
+```
+
+### Displaying the last lines of a file
+To display the last lines of a file, you can use the `tail` command followed by the file name. For example, to display the last 10 lines of a file called `example.txt`, you would type
+```
+tail example.txt
+```
+You can also specify the number of lines to display by providing a number as an argument. For example, to display the last 5 lines of a file called `example.txt`, you would type
+```
+tail -n 5 example.txt
+```
+
 
 These are just a few basic terminal commands to get you started. There are many more commands and options available, so feel free to explore and experiment with the terminal to learn more.
