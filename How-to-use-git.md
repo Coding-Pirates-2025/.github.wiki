@@ -5,7 +5,7 @@ In order to use git you need to install it. You can download it from [git-scm.co
 
 ## Clone a repository
 To work on a repository you need to clone it. Cloning a repository means that you download the repository to your computer.
-Before you clone a repository it is a good idea to create a folder where you keep all of your repositories. After creating this folder, navigate to the folder through your terminal. If you don't know how to use the command line you can follow this guide <coming soon>.
+Before you clone a repository it is a good idea to create a folder where you keep all of your repositories. After creating this folder, navigate to the folder through your terminal. If you don't know how to use the terminal you can follow this [guide](https://github.com/Coding-Pirates-2025/.github/wiki/Basic-terminal-commands).
 
 You can clone a repository by running the following command in your terminal:
 ```bash
