@@ -11,7 +11,7 @@ You can clone a repository by running the following command in your terminal:
 ```bash
 git clone <repository-url>
 ```
-Replace `<repository-url>` with the url of the repository you want to clone. You can find the url of the repository on the repository page on GitHub. Click on the blue "Code" button and select "HTTPS" to get the url. 
+Replace `<repository-url>` with the url of the repository you want to clone. You can find the url of the repository on the repository page on GitHub. Click on the green "Code" button and select "HTTPS" to get the url. 
 
 You might also need to set up your git username and email before you can push changes to the repository. You can do this by running the following commands:
 ```bash
