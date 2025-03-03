@@ -9,7 +9,8 @@ After creating a new project in Godot you need to select the 3D scene. You can d
 The first thing we need to do is to add a floor to the scene. You can do this by following this [guide](https://docs.godotengine.org/en/stable/getting_started/first_3d_game/01.game_setup.html#setting-up-the-playable-area).
 
 After following the guide you can rename the nodes to your liking. Ultimately you should have a scene that looks like this:
-![Ground scene](/Img/ground.png)
+![Ground scene](
+    https://raw.githubusercontent.com/wiki/Coding-Pirates-2025/.github/Img/ground.png)
 
 ## Add character
 
@@ -20,7 +21,7 @@ Now we can add a mesh to the character. You can do this by adding a `MeshInstanc
 Now we can add a camera to the character. You can do this by adding a `Camera3D` to the `CharacterBody3D`. You can then set the position of the camera to `0, 2, 3` (you do this under the transorm section in the inspector). You can also set the rotation of the camera to `-20, 0, 0`. Feel free to experiment with the position and rotation of the camera to get the desired effect.
 
 Now you should have something that looks like this:
-![Character scene](/Img/game_state1.png)
+![Character scene](https://raw.githubusercontent.com/wiki/Coding-Pirates-2025/.github/Img/game_state1.png)
 
 ## Add movement
 Right now the character is static. We need to add some movement to the character. You can do this by adding a script to the `CharacterBody3D`. You can do this by right clicking on the `CharacterBody3D` and then selecting `Attach Script`. 
